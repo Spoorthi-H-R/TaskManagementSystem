@@ -1,0 +1,307 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|c:\\users\\hp\\desktop\\taskmanagementsystem\\taskmanagementsystem\\controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|solutionrelative:taskmanagementsystem\\controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|c:\\users\\hp\\desktop\\taskmanagementsystem\\taskmanagementsystem\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|solutionrelative:taskmanagementsystem\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|c:\\users\\hp\\desktop\\taskmanagementsystem\\taskmanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|solutionrelative:taskmanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|c:\\users\\hp\\desktop\\taskmanagementsystem\\taskmanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|solutionrelative:taskmanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|c:\\users\\hp\\desktop\\taskmanagementsystem\\taskmanagementsystem\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|solutionrelative:taskmanagementsystem\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|c:\\users\\hp\\desktop\\taskmanagementsystem\\taskmanagementsystem\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|solutionrelative:taskmanagementsystem\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|c:\\users\\hp\\desktop\\taskmanagementsystem\\taskmanagementsystem\\migrations\\20260323165452_addusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|solutionrelative:taskmanagementsystem\\migrations\\20260323165452_addusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|c:\\users\\hp\\desktop\\taskmanagementsystem\\taskmanagementsystem\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|solutionrelative:taskmanagementsystem\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|c:\\users\\hp\\desktop\\taskmanagementsystem\\taskmanagementsystem\\repositories\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|solutionrelative:taskmanagementsystem\\repositories\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|c:\\users\\hp\\desktop\\taskmanagementsystem\\taskmanagementsystem\\migrations\\20260323153410_fix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|solutionrelative:taskmanagementsystem\\migrations\\20260323153410_fix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|c:\\users\\hp\\desktop\\taskmanagementsystem\\taskmanagementsystem\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|solutionrelative:taskmanagementsystem\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|c:\\users\\hp\\desktop\\taskmanagementsystem\\taskmanagementsystem\\interfaces\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|solutionrelative:taskmanagementsystem\\interfaces\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|c:\\users\\hp\\desktop\\taskmanagementsystem\\taskmanagementsystem\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|solutionrelative:taskmanagementsystem\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|c:\\users\\hp\\desktop\\taskmanagementsystem\\taskmanagementsystem\\interfaces\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|solutionrelative:taskmanagementsystem\\interfaces\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|c:\\users\\hp\\desktop\\taskmanagementsystem\\taskmanagementsystem\\models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|solutionrelative:taskmanagementsystem\\models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|c:\\users\\hp\\desktop\\taskmanagementsystem\\taskmanagementsystem\\migrations\\20260321200738_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|solutionrelative:taskmanagementsystem\\migrations\\20260321200738_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|c:\\users\\hp\\desktop\\taskmanagementsystem\\taskmanagementsystem\\taskmanagementapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A337A35E-2330-406C-A1B8-376A82F8DC7B}|TaskManagementSystem\\TaskManagementAPI.csproj|solutionrelative:taskmanagementsystem\\taskmanagementapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem\\Services\\JwtService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\Services\\JwtService.cs",
+              "RelativeToolTip": "TaskManagementSystem\\Services\\JwtService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAIwBsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T07:48:43.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\Models\\User.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\Models\\User.cs",
+              "RelativeToolTip": "TaskManagementSystem\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T18:07:28.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\Program.cs",
+              "RelativeToolTip": "TaskManagementSystem\\Program.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAswGQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T18:09:10.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "TaskManagementSystem\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAcwDMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T16:18:47.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TaskController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\Controllers\\TaskController.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem\\Controllers\\TaskController.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\Controllers\\TaskController.cs",
+              "RelativeToolTip": "TaskManagementSystem\\Controllers\\TaskController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T10:12:01.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "TaskManagementSystem\\appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\appsettings.json",
+              "RelativeToolTip": "TaskManagementSystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-21T19:22:40.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20260323165452_AddUsers.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\Migrations\\20260323165452_AddUsers.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem\\Migrations\\20260323165452_AddUsers.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\Migrations\\20260323165452_AddUsers.cs",
+              "RelativeToolTip": "TaskManagementSystem\\Migrations\\20260323165452_AddUsers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T16:54:57.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ITaskRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\Interfaces\\ITaskRepository.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem\\Interfaces\\ITaskRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\Interfaces\\ITaskRepository.cs",
+              "RelativeToolTip": "TaskManagementSystem\\Interfaces\\ITaskRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T14:33:40.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TaskRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\Repositories\\TaskRepository.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem\\Repositories\\TaskRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\Repositories\\TaskRepository.cs",
+              "RelativeToolTip": "TaskManagementSystem\\Repositories\\TaskRepository.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAIwC0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T14:53:14.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "TaskManagementSystem\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T18:24:32.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ITaskService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\Interfaces\\ITaskService.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem\\Interfaces\\ITaskService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\Interfaces\\ITaskService.cs",
+              "RelativeToolTip": "TaskManagementSystem\\Interfaces\\ITaskService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T14:37:08.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TaskService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\Services\\TaskService.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem\\Services\\TaskService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\Services\\TaskService.cs",
+              "RelativeToolTip": "TaskManagementSystem\\Services\\TaskService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T14:56:00.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20260323153410_Fix.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\Migrations\\20260323153410_Fix.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem\\Migrations\\20260323153410_Fix.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\Migrations\\20260323153410_Fix.cs",
+              "RelativeToolTip": "TaskManagementSystem\\Migrations\\20260323153410_Fix.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T15:34:16.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\Models\\TaskItem.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem\\Models\\TaskItem.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\Models\\TaskItem.cs",
+              "RelativeToolTip": "TaskManagementSystem\\Models\\TaskItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T18:09:43.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20260321200738_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\Migrations\\20260321200738_InitialCreate.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem\\Migrations\\20260321200738_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\Migrations\\20260321200738_InitialCreate.cs",
+              "RelativeToolTip": "TaskManagementSystem\\Migrations\\20260321200738_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T20:07:43.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoginModel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\Models\\LoginModel.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem\\Models\\LoginModel.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\Models\\LoginModel.cs",
+              "RelativeToolTip": "TaskManagementSystem\\Models\\LoginModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T17:32:15.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TaskManagementAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\TaskManagementAPI.csproj",
+              "RelativeDocumentMoniker": "TaskManagementSystem\\TaskManagementAPI.csproj",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\TaskManagementSystem\\TaskManagementSystem\\TaskManagementAPI.csproj",
+              "RelativeToolTip": "TaskManagementSystem\\TaskManagementAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-20T17:47:01.775Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
